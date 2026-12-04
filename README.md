@@ -55,3 +55,4 @@ O usuário envia números por uma tela em Angular e um worker calcula média e m
 ## Contato
 
 - LinkedIn: [linkedin.com/in/lucas-andraden](https://www.linkedin.com/in/lucas-andraden/)
+- E-mail: [joslucsworkspace@gmail.com](mailto:joslucsworkspace@gmail.com)
