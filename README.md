@@ -42,7 +42,7 @@ App de finanças pessoais (PWA) que junta lançamentos manuais, Open Finance, ex
 Lê o save binário do Modo Carreira do EA FC 27 direto no navegador. O formato foi descoberto por engenharia reversa, e o parser em TypeScript roda num Web Worker para o arquivo não sair da máquina do usuário. Tem assistente com IA (Gemini, com fallback para Groq) e CI com typecheck e testes.
 `Next.js` `React` `TypeScript` `Web Worker` `IndexedDB` `Vitest` `GitHub Actions`
 
-**[Processamento assíncrono com fila](https://github.com/JosLuc/fullstack-app)**
+**[Processamento assíncrono com fila](https://github.com/JosLuc/processamento-assincrono-angular-django)**
 O usuário envia números por uma tela em Angular e um worker calcula média e mediana em segundo plano, enquanto a tela acompanha o status. Back-end em Django, fila no RabbitMQ e worker Celery, orquestrados com Docker Compose.
 `Angular` `TypeScript` `Django` `RabbitMQ` `Celery` `Docker`
 
